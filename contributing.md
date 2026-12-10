@@ -220,6 +220,6 @@ simply how these tools work in practice.
 
 ---
 
-*diablo-4-assistant · Updated 2026-12-09 · Shared under the MIT License*
+*diablo-4-assistant · Updated 2026-12-10 · Shared under the MIT License*
 
-<!-- updated 2026-12-09 -->
+<!-- updated 2026-12-10 -->
